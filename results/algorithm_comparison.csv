@@ -1,0 +1,3 @@
+algorithm,training_time_s,accuracy,weighted_f1,macro_f1
+lr,27.825,0.78434,0.77255,0.45687
+rf,21.212,0.48991,0.39436,0.08474

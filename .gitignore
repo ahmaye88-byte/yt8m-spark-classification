@@ -1,0 +1,33 @@
+# Big data — never commit
+data/
+spark/
+spark-3.5.4-bin-hadoop3*
+
+# Logs and temp output
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Spark artifacts
+*.crc
+metastore_db/
+spark-warehouse/
+derby.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Backups from sed -i.bak
+*.bak
+
+# Smoke test artifacts (kept locally, not part of paper results)
+results/smoke_*.json

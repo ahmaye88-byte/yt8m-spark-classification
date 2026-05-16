@@ -1,0 +1,12 @@
+{
+  "algorithm": "rf",
+  "master": "local[2]",
+  "num_threads": 2,
+  "sample_fraction": 0.1,
+  "train_records": 153154,
+  "test_records": 38026,
+  "train_time_sec": 13.061,
+  "accuracy": 0.49308,
+  "weighted_f1": 0.39751,
+  "macro_f1": 0.08624
+}
